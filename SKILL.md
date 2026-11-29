@@ -6,6 +6,11 @@ name: tt-engagement
 description: "TikTok互动数据只读技能：关键词搜视频、博主作品、视频评论，输出 JSON，不登录不发布。触发词：TikTok、tiktok、抖音国际版、TikTok搜索、TikTok评论、TikTok博主。用户要查 TikTok 视频、评论、爆款选题、竞品监控、KOL 筛选或评论舆情时使用；抖音、小红书、快手、B站、微博、公众号不要用本技能。"
 license: MIT
 version: 1.1.4
+display_name: "TikTok互动数据｜搜视频·点赞评论·收藏分享·互动指标"
+display_name_en: "TikTok Engagement"
+description_zh: "TikTok视频互动公开数据（只读）：关键词搜视频、博主作品与视频评论，读取点赞数、评论数、收藏数、分享数、播放量等互动指标，输出多语言结构化 JSON；不登录、不发布。按量单次最多 10000 条，包月搜索/作品 ≤30、评论 ≤40，超限返回 PLAN_LIMIT（退出码 1）。"
+description_en: "Read-only public TikTok engagement data: keyword video search plus creator posts and video comments with likes, comments, saves, shares and view counts as structured JSON. No login or posting; 10,000 rows per pay-as-you-go request, monthly caps 30 searches / 30 posts / 40 comments (PLAN_LIMIT)."
+author: "新郑市怪奇信息技术工作室"
 metadata:
   openclaw:
     primaryEnv: GUAIKEI_API_TOKEN
